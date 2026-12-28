@@ -18,6 +18,7 @@
 
 | Project | What I'm building |
 | --- | --- |
+| [**nucage**](https://github.com/Ayan-sh03/nucage) | A sandboxed Nushell engine bridging MCP servers, OpenAPI specs, and REST APIs behind two LLM tools to cut context overhead. **Rust · Nushell · MCP** |
 | [**Ticker**](https://github.com/Ayan-sh03/ticker) | Event seat reservations with timed holds, concurrency-safe booking, organizer dashboards, and an audit trail. **Go · PostgreSQL · Redis · React** |
 | [**Lanternfall**](https://github.com/Ayan-sh03/lanternfall) | A dungeon crawler where lamp oil powers both your light and your attacks. Procedural depths, a persistent nemesis, and Windows + Android builds. **Godot** |
 | [**mini-llm**](https://github.com/Ayan-sh03/mini-llm) | An educational 123M-parameter language-model training pipeline: tokenization, pretraining, resumable checkpoints, and supervised fine-tuning. **Python · PyTorch · LitGPT** |
